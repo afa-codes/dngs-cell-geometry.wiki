@@ -2,9 +2,9 @@ Welcome to the dngs-cell-geometry wiki! <br/>Bem-vindo à wiki do dngs-cell-geom
 
 ## For English speakers 
 
-&nbsp; [[Q1R1pt ‐ Geometric properties of cell shapes]]
+&nbsp; [[Q1R1en ‐ Geometric properties of cell shapes]]
 
-&nbsp; [[Q2R1pt ‐ Relevance of the properties for applications]]
+&nbsp; [[Q2R1en ‐ Relevance of the properties to applications]]
 
 ## Para falantes do Português 
 
