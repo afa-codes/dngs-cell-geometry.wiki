@@ -1,5 +1,6 @@
+Brazilian Portuguese text.
 
-**Consulta Delphi DGGS-4N · Rodada 01 · Painel de geometria**
+**Consulta Delphi DGGS-4N · Rodada 01 · Painel de geometria** 
 
 ## Apresentação
 
